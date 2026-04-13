@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+.kart{
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    width: 280px;
+}
+.kart img{
+    width: 100%;
+    border-radius: 10px;
+}
+.kart h2{
+    color: black;
+    margin: 15px 0 10px 0;
+}
+.qiymet{
+    color: green;
+    font-weight: bold;
+    font-size: 20px;
+}
